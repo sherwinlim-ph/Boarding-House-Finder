@@ -1,0 +1,7 @@
+{
+    "cmake.sourceDirectory": "/home/sherwinjr/Documents/Boarding-House-Finder/linux",
+    "java.import.gradle.enabled": false,
+    "java.import.maven.enabled": false,
+    "java.autobuild.enabled": false,
+    "java.jdt.ls.vmargs": "-Xmx512m"
+}
